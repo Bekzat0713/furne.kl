@@ -1,0 +1,123 @@
+#space-styling {
+  position: relative;
+  height: 400vh;
+  color: #f4ebdd;
+  background: #241b15;
+  letter-spacing: -.028em;
+}
+.styling-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  isolation: isolate;
+}
+.styling-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  user-select: none;
+}
+.styling-content {
+  position: relative;
+  height: 100%;
+  padding: clamp(24px, 5.6svh, 76px) var(--gutter);
+  background: linear-gradient(90deg, #120c089c, #120c084d 36%, transparent 72%),
+              linear-gradient(0deg, #120c086b, transparent 24%);
+}
+.styling-label, .styling-hint {
+  margin: 0;
+  font-weight: 650;
+  font-size: clamp(.75rem, .89vw, 1rem);
+  letter-spacing: .115em;
+  text-transform: uppercase;
+}
+.styling-label { color: #ffb37e }
+.styling-chapter {
+  position: absolute;
+  inset: 22% var(--gutter) auto;
+  pointer-events: none;
+}
+.styling-chapter h2 {
+  margin: 0 0 0 -.045em;
+  font-size: min(7vw, 12svh, 7.25rem);
+  font-weight: 545;
+  line-height: .96;
+  letter-spacing: -.062em;
+}
+.styling-period { color: var(--orange) }
+.styling-chapter p {
+  font-size: clamp(1rem, 1.32vw, 1.35rem);
+  line-height: 1.45;
+  margin: clamp(16px, 2.75svh, 30px) 0 0;
+}
+.styling-chapter a {
+  display: inline-flex;
+  align-items: center;
+  gap: 1em;
+  font-size: clamp(.9rem, 1vw, 1.125rem);
+  font-weight: 620;
+  padding: 0 1.6em;
+  min-height: 3.4em;
+  margin-top: clamp(18px, 3svh, 36px);
+  border-radius: 99px;
+  background: #f4ebdd;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color .25s, background-color .25s;
+}
+.styling-chapter:not([inert]) a { pointer-events: auto }
+.styling-chapter a:hover { background: var(--orange); color: white }
+.styling-chapter a:focus-visible { outline: 2px solid white; outline-offset: 5px }
+.styling-bottom {
+  position: absolute;
+  inset: auto var(--gutter) max(4svh, env(safe-area-inset-bottom));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.styling-hint { display: flex; align-items: center; gap: .7em; font-size: .7rem }
+.styling-hint svg, .styling-chapter a svg { width: 1.25em; height: 1.25em }
+.styling-progress { width: clamp(64px, 9vw, 130px); height: 2px; background: #fff5 }
+.styling-progress > div { height: 100%; transform-origin: left; background: currentColor }
+@media (max-width: 768px), (max-aspect-ratio: 1/1) {
+  #space-styling { height: 280vh }
+}
+@media (max-aspect-ratio: 1/1) {
+  .styling-media { object-position: 87% center }
+  .styling-content {
+    padding-block: 4svh;
+    background: linear-gradient(180deg, #130c08b8, #130c0899 28%, transparent 62%, #130c0866);
+  }
+  .styling-chapter { top: 15% }
+  .styling-chapter h2 { font-size: min(11.8vw, 8svh, 5rem) }
+  .styling-chapter p { margin-top: 1em; font-size: clamp(.875rem, 3.8vw, 1.1rem) }
+  .styling-chapter a { margin-top: 1.25em; min-height: 46px }
+}
+/* Vertical cut (mobile only): the furniture sits in the lower half of the
+   frame, so cropping favours the bottom and the scrim only shades the copy. */
+@media (max-width: 768px) {
+  .styling-media { object-position: 50% 72% }
+  .styling-content {
+    padding-top: max(4svh, env(safe-area-inset-top));
+    background: linear-gradient(180deg, #130c08a6, #130c0870 26%, transparent 50%, transparent 78%, #130c0859);
+  }
+  .styling-chapter { text-shadow: 0 1px 18px #130c0859 }
+}
+@media (max-height: 540px) {
+  .styling-content { padding-block: 4svh }
+  .styling-chapter { top: 17% }
+  .styling-chapter h2 { font-size: min(10vw, 11svh) }
+  .styling-chapter p { margin-top: 3svh; font-size: .875rem }
+  .styling-chapter a { margin-top: 3svh; min-height: 44px; font-size: .85rem }
+}
+#space-styling.styling-static { height: auto }
+.styling-static .styling-stage { position: relative; min-height: 310px }
+@media (prefers-reduced-motion: reduce) {
+  .styling-chapter a { transition: none }
+}

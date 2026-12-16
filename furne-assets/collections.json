@@ -1,0 +1,22 @@
+[
+  {
+    "category": "sofas",
+    "image": "images/sofas/sorianna-sofa.webp"
+  },
+  {
+    "category": "chairs",
+    "image": "images/chairs/barcelona-chair.webp"
+  },
+  {
+    "category": "tables",
+    "image": "images/tables/noguchi-coffee-table.webp"
+  },
+  {
+    "category": "lighting",
+    "image": "images/lighting/mushroom-lamp.webp"
+  },
+  {
+    "category": "homeware",
+    "image": "images/homeware/giotto-magazine-holder.webp"
+  }
+]
