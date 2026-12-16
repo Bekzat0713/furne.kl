@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "alta-lounge-chair",
+    "name": "Alta Lounge Chair",
+    "category": "chairs",
+    "price_myr": 2699,
+    "price_sources": [
+      {
+        "page": 13,
+        "price_myr": 2699
+      }
+    ],
+    "images": [
+      "images/chairs/alta-lounge-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "ball-chair",
+    "name": "Ball Chair",
+    "category": "chairs",
+    "price_myr": 2999,
+    "price_sources": [
+      {
+        "page": 16,
+        "price_myr": 2999
+      }
+    ],
+    "images": [
+      "images/chairs/ball-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "barcelona-chair",
+    "name": "Barcelona Chair",
+    "category": "chairs",
+    "price_myr": 1199,
+    "price_sources": [
+      {
+        "page": 12,
+        "price_myr": 1199
+      }
+    ],
+    "images": [
+      "images/chairs/barcelona-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "bibendum-chair",
+    "name": "Bibendum Chair",
+    "category": "chairs",
+    "price_myr": 1299,
+    "price_sources": [
+      {
+        "page": 12,
+        "price_myr": 1299
+      }
+    ],
+    "images": [
+      "images/chairs/bibendum-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "boucle-dining-chair",
+    "name": "Boucle Dining Chair",
+    "category": "chairs",
+    "price_myr": 629,
+    "price_sources": [
+      {
+        "page": 12,
+        "price_myr": 629
+      }
+    ],
+    "images": [
+      "images/chairs/boucle-dining-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "chrome-ball-chair",
+    "name": "Chrome Ball Chair",
+    "category": "chairs",
+    "price_myr": 3499,
+    "price_sources": [
+      {
+        "page": 16,
+        "price_myr": 3499
+      }
+    ],
+    "images": [
+      "images/chairs/chrome-ball-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "eames-lounge-chair",
+    "name": "Eames Lounge Chair",
+    "category": "chairs",
+    "price_myr": 2499,
+    "price_sources": [
+      {
+        "page": 13,
+        "price_myr": 2499
+      }
+    ],
+    "images": [
+      "images/chairs/eames-lounge-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "egg-pod-swivel-chair",
+    "name": "Egg Pod Swivel Chair",
+    "category": "chairs",
+    "price_myr": 2799,
+    "price_sources": [
+      {
+        "page": 16,
+        "price_myr": 2799
+      }
+    ],
+    "images": [
+      "images/chairs/egg-pod-swivel-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "etcetera-lounge-chair",
+    "name": "Etcetera Lounge Chair",
+    "category": "chairs",
+    "price_myr": 3999,
+    "price_sources": [
+      {
+        "page": 13,
+        "price_myr": 3999
+      }
+    ],
+    "images": [
+      "images/chairs/etcetera-lounge-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "floating-bubble-chair",
+    "name": "Floating Bubble Chair",
+    "category": "chairs",
+    "price_myr": 2199,
+    "price_sources": [
+      {
+        "page": 16,
+        "price_myr": 2199
+      }
+    ],
+    "images": [
+      "images/chairs/floating-bubble-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "garden-egg-chair",
+    "name": "Garden Egg Chair",
+    "category": "chairs",
+    "price_myr": 1499,
+    "price_sources": [
+      {
+        "page": 16,
+        "price_myr": 1499
+      }
+    ],
+    "images": [
+      "images/chairs/garden-egg-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "giorgetti-chair",
+    "name": "Giorgetti Chair",
+    "category": "chairs",
+    "price_myr": 999,
+    "price_sources": [
+      {
+        "page": 16,
+        "price_myr": 999
+      }
+    ],
+    "images": [
+      "images/chairs/giorgetti-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "groovy-armchair",
+    "name": "Groovy Armchair",
+    "category": "chairs",
+    "price_myr": 649,
+    "price_sources": [
+      {
+        "page": 13,
+        "price_myr": 649
+      }
+    ],
+    "images": [
+      "images/chairs/groovy-armchair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "hyaline-chair",
+    "name": "Hyaline Chair",
+    "category": "chairs",
+    "price_myr": 2499,
+    "price_sources": [
+      {
+        "page": 13,
+        "price_myr": 2499
+      }
+    ],
+    "images": [
+      "images/chairs/hyaline-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "kraniya-chair",
+    "name": "Kraniya Chair",
+    "category": "chairs",
+    "price_myr": 1499,
+    "price_sources": [
+      {
+        "page": 13,
+        "price_myr": 1499
+      }
+    ],
+    "images": [
+      "images/chairs/kraniya-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "lc1-chair",
+    "name": "Lc1 Chair",
+    "category": "chairs",
+    "price_myr": 999,
+    "price_sources": [
+      {
+        "page": 12,
+        "price_myr": 999
+      }
+    ],
+    "images": [
+      "images/chairs/lc1-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "lc4-lounge-chair",
+    "name": "Lc4 Lounge Chair",
+    "category": "chairs",
+    "price_myr": 2899,
+    "price_sources": [
+      {
+        "page": 13,
+        "price_myr": 2899
+      }
+    ],
+    "images": [
+      "images/chairs/lc4-lounge-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "limande-armchair",
+    "name": "Limande Armchair",
+    "category": "chairs",
+    "price_myr": 899,
+    "price_sources": [
+      {
+        "page": 12,
+        "price_myr": 899
+      }
+    ],
+    "images": [
+      "images/chairs/limande-armchair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "lobster-lounge-chair-with-ottoman",
+    "name": "Lobster Lounge Chair With Ottoman",
+    "category": "chairs",
+    "price_myr": 3399,
+    "price_sources": [
+      {
+        "page": 13,
+        "price_myr": 3399
+      }
+    ],
+    "images": [
+      "images/chairs/lobster-lounge-chair-with-ottoman.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "lobster-lounge-chair",
+    "name": "Lobster Lounge Chair",
+    "category": "chairs",
+    "price_myr": 2099,
+    "price_sources": [
+      {
+        "page": 13,
+        "price_myr": 2099
+      }
+    ],
+    "images": [
+      "images/chairs/lobster-lounge-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "panton-chair",
+    "name": "Panton Chair",
+    "category": "chairs",
+    "price_myr": 4499,
+    "price_sources": [
+      {
+        "page": 16,
+        "price_myr": 4499
+      }
+    ],
+    "images": [
+      "images/chairs/panton-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "pastil-lounge-chair",
+    "name": "Pastil Lounge Chair",
+    "category": "chairs",
+    "price_myr": 1499,
+    "price_sources": [
+      {
+        "page": 16,
+        "price_myr": 1499
+      }
+    ],
+    "images": [
+      "images/chairs/pastil-lounge-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "sillas-dining-chair",
+    "name": "Sillas Dining Chair",
+    "category": "chairs",
+    "price_myr": 399,
+    "price_sources": [
+      {
+        "page": 12,
+        "price_myr": 399
+      }
+    ],
+    "images": [
+      "images/chairs/sillas-dining-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "swivel-chair",
+    "name": "Swivel Chair",
+    "category": "chairs",
+    "price_myr": 1199,
+    "price_sources": [
+      {
+        "page": 12,
+        "price_myr": 1199
+      }
+    ],
+    "images": [
+      "images/chairs/swivel-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "tina-risto-halme-chair",
+    "name": "Tina Risto Halme Chair",
+    "category": "chairs",
+    "price_myr": 6999,
+    "price_sources": [
+      {
+        "page": 16,
+        "price_myr": 6999
+      }
+    ],
+    "images": [
+      "images/chairs/tina-risto-halme-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "tott-dining-chair",
+    "name": "Tott Dining Chair",
+    "category": "chairs",
+    "price_myr": 499,
+    "price_sources": [
+      {
+        "page": 12,
+        "price_myr": 499
+      }
+    ],
+    "images": [
+      "images/chairs/tott-dining-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "tulip-chair",
+    "name": "Tulip Chair",
+    "category": "chairs",
+    "price_myr": 549,
+    "price_sources": [
+      {
+        "page": 6,
+        "price_myr": 549
+      }
+    ],
+    "images": [
+      "images/chairs/tulip-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "wassily-chair",
+    "name": "Wassily Chair",
+    "category": "chairs",
+    "price_myr": 899,
+    "price_sources": [
+      {
+        "page": 12,
+        "price_myr": 899
+      }
+    ],
+    "images": [
+      "images/chairs/wassily-chair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "giotto-magazine-holder",
+    "name": "Giotto Magazine Holder",
+    "category": "homeware",
+    "price_myr": 599,
+    "price_sources": [
+      {
+        "page": 6,
+        "price_myr": 599
+      }
+    ],
+    "images": [
+      "images/homeware/giotto-magazine-holder.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "plopp-balloon-metal-stool",
+    "name": "Plopp Balloon Metal Stool",
+    "category": "homeware",
+    "price_myr": 799,
+    "price_sources": [
+      {
+        "page": 6,
+        "price_myr": 799
+      }
+    ],
+    "images": [
+      "images/homeware/plopp-balloon-metal-stool.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "ring-a-date-calendar",
+    "name": "Ring A Date Calendar",
+    "category": "homeware",
+    "price_myr": 149,
+    "price_sources": [
+      {
+        "page": 6,
+        "price_myr": 149
+      }
+    ],
+    "images": [
+      "images/homeware/ring-a-date-calendar.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "slope-bookend",
+    "name": "Slope Bookend",
+    "category": "homeware",
+    "price_myr": 349,
+    "price_sources": [
+      {
+        "page": 6,
+        "price_myr": 349
+      }
+    ],
+    "images": [
+      "images/homeware/slope-bookend.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "space-egg-office-bin",
+    "name": "Space Egg Office Bin",
+    "category": "homeware",
+    "price_myr": 849,
+    "price_sources": [
+      {
+        "page": 7,
+        "price_myr": 849
+      }
+    ],
+    "images": [
+      "images/homeware/space-egg-office-bin.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "c-ot-floor-lamp-l",
+    "name": "C Ot Floor Lamp L",
+    "category": "lighting",
+    "price_myr": 1499,
+    "price_sources": [
+      {
+        "page": 19,
+        "price_myr": 1499
+      }
+    ],
+    "images": [
+      "images/lighting/c-ot-floor-lamp-l.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "c-ot-table-lamp-s",
+    "name": "C Ot Table Lamp S",
+    "category": "lighting",
+    "price_myr": 499,
+    "price_sources": [
+      {
+        "page": 19,
+        "price_myr": 499
+      }
+    ],
+    "images": [
+      "images/lighting/c-ot-table-lamp-s.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "chiara-floor-lamp",
+    "name": "Chiara Floor Lamp",
+    "category": "lighting",
+    "price_myr": 1399,
+    "price_sources": [
+      {
+        "page": 20,
+        "price_myr": 1399
+      }
+    ],
+    "images": [
+      "images/lighting/chiara-floor-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "donut-lamp",
+    "name": "Donut Lamp",
+    "category": "lighting",
+    "price_myr": 599,
+    "price_sources": [
+      {
+        "page": 19,
+        "price_myr": 599
+      }
+    ],
+    "images": [
+      "images/lighting/donut-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "floor-to-ceiling-lamp",
+    "name": "Floor To Ceiling Lamp",
+    "category": "lighting",
+    "price_myr": 1099,
+    "price_sources": [
+      {
+        "page": 20,
+        "price_myr": 1099
+      }
+    ],
+    "images": [
+      "images/lighting/floor-to-ceiling-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "iris-lamp",
+    "name": "Iris Lamp",
+    "category": "lighting",
+    "price_myr": 599,
+    "price_sources": [
+      {
+        "page": 19,
+        "price_myr": 599
+      }
+    ],
+    "images": [
+      "images/lighting/iris-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "joe-columbo-lamp",
+    "name": "Joe Columbo Lamp",
+    "category": "lighting",
+    "price_myr": 549,
+    "price_sources": [
+      {
+        "page": 19,
+        "price_myr": 549
+      }
+    ],
+    "images": [
+      "images/lighting/joe-columbo-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "jp-double-floor-lamp",
+    "name": "Jp Double Floor Lamp",
+    "category": "lighting",
+    "price_myr": 899,
+    "price_sources": [
+      {
+        "page": 20,
+        "price_myr": 899
+      }
+    ],
+    "images": [
+      "images/lighting/jp-double-floor-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "jp-single-floor-lamp",
+    "name": "Jp Single Floor Lamp",
+    "category": "lighting",
+    "price_myr": 999,
+    "price_sources": [
+      {
+        "page": 6,
+        "price_myr": 999
+      },
+      {
+        "page": 20,
+        "price_myr": 999
+      }
+    ],
+    "images": [
+      "images/lighting/jp-single-floor-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "jp-table-lamp",
+    "name": "Jp Table Lamp",
+    "category": "lighting",
+    "price_myr": 1199,
+    "price_sources": [
+      {
+        "page": 20,
+        "price_myr": 1199
+      }
+    ],
+    "images": [
+      "images/lighting/jp-table-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "mushroom-lamp",
+    "name": "Mushroom Lamp",
+    "category": "lighting",
+    "price_myr": 129,
+    "price_sources": [
+      {
+        "page": 19,
+        "price_myr": 129
+      }
+    ],
+    "images": [
+      "images/lighting/mushroom-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "noctambule-floor-lamp",
+    "name": "Noctambule Floor Lamp",
+    "category": "lighting",
+    "price_myr": 1499,
+    "price_sources": [
+      {
+        "page": 6,
+        "price_myr": 1499
+      }
+    ],
+    "images": [
+      "images/lighting/noctambule-floor-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "reverse-lamp",
+    "name": "Reverse Lamp",
+    "category": "lighting",
+    "price_myr": 549,
+    "price_sources": [
+      {
+        "page": 19,
+        "price_myr": 549
+      }
+    ],
+    "images": [
+      "images/lighting/reverse-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "sc-floor-lamp",
+    "name": "Sc Floor Lamp",
+    "category": "lighting",
+    "price_myr": 699,
+    "price_sources": [
+      {
+        "page": 20,
+        "price_myr": 699
+      }
+    ],
+    "images": [
+      "images/lighting/sc-floor-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "snoopy-lamp",
+    "name": "Snoopy Lamp",
+    "category": "lighting",
+    "price_myr": null,
+    "price_sources": [
+      {
+        "page": 6,
+        "price_myr": 699
+      },
+      {
+        "page": 19,
+        "price_myr": 599
+      }
+    ],
+    "images": [
+      "images/lighting/snoopy-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "taccia-table-lamp",
+    "name": "Taccia Table Lamp",
+    "category": "lighting",
+    "price_myr": 499,
+    "price_sources": [
+      {
+        "page": 19,
+        "price_myr": 499
+      }
+    ],
+    "images": [
+      "images/lighting/taccia-table-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "velo-chrome-table-lamp",
+    "name": "Velo Chrome Table Lamp",
+    "category": "lighting",
+    "price_myr": 599,
+    "price_sources": [
+      {
+        "page": 19,
+        "price_myr": 599
+      }
+    ],
+    "images": [
+      "images/lighting/velo-chrome-table-lamp.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "barcelona-sofa-3-seater",
+    "name": "Barcelona Sofa 3 Seater",
+    "category": "sofas",
+    "price_myr": 2999,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": 2999
+      }
+    ],
+    "images": [
+      "images/sofas/barcelona-sofa-3-seater.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "blogger-sofa",
+    "name": "Blogger Sofa",
+    "category": "sofas",
+    "price_myr": 4199,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": 4199
+      }
+    ],
+    "images": [
+      "images/sofas/blogger-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "bubble-pedro-single",
+    "name": "Bubble Pedro Single",
+    "category": "sofas",
+    "price_myr": 2799,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": 2799
+      }
+    ],
+    "images": [
+      "images/sofas/bubble-pedro-single.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "bubble-pedro",
+    "name": "Bubble Pedro",
+    "category": "sofas",
+    "price_myr": 5999,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": 5999
+      }
+    ],
+    "images": [
+      "images/sofas/bubble-pedro.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "cor-triio-sofa",
+    "name": "Cor Triio Sofa",
+    "category": "sofas",
+    "price_myr": 4899,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": 4899
+      }
+    ],
+    "images": [
+      "images/sofas/cor-triio-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "ds-snake-modular-sofa",
+    "name": "Ds Snake Modular Sofa",
+    "category": "sofas",
+    "price_myr": null,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": null
+      }
+    ],
+    "images": [
+      "images/sofas/ds-snake-modular-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "ds-terazza-sofa",
+    "name": "Ds Terazza Sofa",
+    "category": "sofas",
+    "price_myr": 5799,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": 5799
+      }
+    ],
+    "images": [
+      "images/sofas/ds-terazza-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "lanyx-saddie",
+    "name": "Lanyx Saddie",
+    "category": "sofas",
+    "price_myr": 4799,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": 4799
+      }
+    ],
+    "images": [
+      "images/sofas/lanyx-saddie.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "lc2-2-seater",
+    "name": "Lc2 2 Seater",
+    "category": "sofas",
+    "price_myr": 2399,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": 2399
+      }
+    ],
+    "images": [
+      "images/sofas/lc2-2-seater.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "lc2-armchair",
+    "name": "Lc2 Armchair",
+    "category": "sofas",
+    "price_myr": 1799,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": 1799
+      }
+    ],
+    "images": [
+      "images/sofas/lc2-armchair.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "new-moon-couch",
+    "name": "New Moon Couch",
+    "category": "sofas",
+    "price_myr": 5499,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": 5499
+      }
+    ],
+    "images": [
+      "images/sofas/new-moon-couch.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "odea-sofa",
+    "name": "Odea Sofa",
+    "category": "sofas",
+    "price_myr": 5499,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": 5499
+      }
+    ],
+    "images": [
+      "images/sofas/odea-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "plush-sofa",
+    "name": "Plush Sofa",
+    "category": "sofas",
+    "price_myr": 4299,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": 4299
+      }
+    ],
+    "images": [
+      "images/sofas/plush-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "sorianna-sofa",
+    "name": "Sorianna Sofa",
+    "category": "sofas",
+    "price_myr": 2499,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": 2499
+      }
+    ],
+    "images": [
+      "images/sofas/sorianna-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "teddy-sofa",
+    "name": "Teddy Sofa",
+    "category": "sofas",
+    "price_myr": 1999,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": 1999
+      }
+    ],
+    "images": [
+      "images/sofas/teddy-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "the-camo-sofas",
+    "name": "The Camo Sofas",
+    "category": "sofas",
+    "price_myr": null,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": null
+      }
+    ],
+    "images": [
+      "images/sofas/the-camo-sofas.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "tofu-sofa",
+    "name": "Tofu Sofa",
+    "category": "sofas",
+    "price_myr": 3499,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": 3499
+      }
+    ],
+    "images": [
+      "images/sofas/tofu-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "togo-armrest",
+    "name": "Togo Armrest",
+    "category": "sofas",
+    "price_myr": 5499,
+    "price_sources": [
+      {
+        "page": 9,
+        "price_myr": 5499
+      }
+    ],
+    "images": [
+      "images/sofas/togo-armrest.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "u-modular-sofa",
+    "name": "U Modular Sofa",
+    "category": "sofas",
+    "price_myr": 3299,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": 3299
+      }
+    ],
+    "images": [
+      "images/sofas/u-modular-sofa.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "wabi-sabi",
+    "name": "Wabi Sabi",
+    "category": "sofas",
+    "price_myr": 3499,
+    "price_sources": [
+      {
+        "page": 10,
+        "price_myr": 3499
+      }
+    ],
+    "images": [
+      "images/sofas/wabi-sabi.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "curve-steel-coffee-table",
+    "name": "Curve Steel Coffee Table",
+    "category": "tables",
+    "price_myr": 349,
+    "price_sources": [
+      {
+        "page": 18,
+        "price_myr": 349
+      }
+    ],
+    "images": [
+      "images/tables/curve-steel-coffee-table.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "low-poly-round-table",
+    "name": "Low Poly Round Table",
+    "category": "tables",
+    "price_myr": 389,
+    "price_sources": [
+      {
+        "page": 18,
+        "price_myr": 389
+      }
+    ],
+    "images": [
+      "images/tables/low-poly-round-table.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "noguchi-coffee-table",
+    "name": "Noguchi Coffee Table",
+    "category": "tables",
+    "price_myr": 1799,
+    "price_sources": [
+      {
+        "page": 7,
+        "price_myr": 1799
+      }
+    ],
+    "images": [
+      "images/tables/noguchi-coffee-table.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "rama-stool",
+    "name": "Rama Stool",
+    "category": "tables",
+    "price_myr": 649,
+    "price_sources": [
+      {
+        "page": 18,
+        "price_myr": 649
+      }
+    ],
+    "images": [
+      "images/tables/rama-stool.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "tulip-table-v1",
+    "name": "Tulip Table V1",
+    "category": "tables",
+    "price_myr": 699,
+    "price_sources": [
+      {
+        "page": 18,
+        "price_myr": 699
+      }
+    ],
+    "images": [
+      "images/tables/tulip-table-v1.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "tulip-table-v2",
+    "name": "Tulip Table V2",
+    "category": "tables",
+    "price_myr": 399,
+    "price_sources": [
+      {
+        "page": 18,
+        "price_myr": 399
+      }
+    ],
+    "images": [
+      "images/tables/tulip-table-v2.webp"
+    ],
+    "availability": null
+  },
+  {
+    "id": "zigzag-stool",
+    "name": "Zigzag Stool",
+    "category": "tables",
+    "price_myr": 249,
+    "price_sources": [
+      {
+        "page": 18,
+        "price_myr": 249
+      }
+    ],
+    "images": [
+      "images/tables/zigzag-stool.webp"
+    ],
+    "availability": null
+  }
+]

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+originals/
+*.zip
+.vite/
+test-results/
+
+# Generated test screenshots (scripts/*.mjs recreate them)
+screenshots/
+# Raw source videos; optimized copies live in public/videos/
+/Furniture_campaign_video_creation_*.mp4

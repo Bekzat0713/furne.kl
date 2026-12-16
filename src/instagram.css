@@ -1,0 +1,159 @@
+.ig-section {
+  --ig-ink: #24221f;
+  --ig-orange: #c84404;
+  position: relative;
+  padding: clamp(64px, 6.5vw, 120px) 4.42vw clamp(64px, 6vw, 112px);
+  background: #f4ebdd;
+  color: var(--ig-ink);
+  font-family: Manrope, sans-serif;
+  letter-spacing: -.045em;
+}
+.ig-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: clamp(28px, 2.6vw, 48px);
+}
+.ig-label {
+  margin: 0 0 22px;
+  color: var(--ig-orange);
+  font-size: clamp(13px, 1vw, 18px);
+  font-weight: 720;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
+.ig-intro h2 {
+  margin: 0;
+  font-size: clamp(48px, 5.25vw, 102px);
+  font-weight: 650;
+  line-height: .99;
+  letter-spacing: -.075em;
+}
+.ig-intro h2 span { color: var(--ig-orange); }
+.ig-description {
+  margin: 18px 0 0;
+  color: #625b52;
+  font-size: clamp(17px, 1.35vw, 24px);
+  font-weight: 460;
+  line-height: 1.35;
+  letter-spacing: -.04em;
+}
+.ig-handle {
+  display: inline-flex;
+  align-items: center;
+  gap: .3em;
+  min-height: 44px;
+  margin-bottom: 4px;
+  border-bottom: 1.5px solid currentColor;
+  font-size: clamp(18px, 1.6vw, 30px);
+  font-weight: 640;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .25s;
+}
+.ig-handle svg { width: 1em; height: 1em; transition: transform .3s; }
+.ig-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 1.1vw, 20px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ig-item { min-width: 0; }
+.ig-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: clamp(10px, 1.1vw, 18px);
+  background: #d9cbb9;
+  color: #fffaf3;
+  text-decoration: none;
+  transform: translateZ(0);
+}
+.ig-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(0deg, rgba(30, 20, 12, .55), transparent 32%),
+    linear-gradient(180deg, rgba(30, 20, 12, .28), transparent 20%);
+  pointer-events: none;
+}
+.ig-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s cubic-bezier(.2, .7, .2, 1), opacity .45s ease;
+}
+/* The cover stays on top of the reel until frames are actually playing. */
+.ig-video { opacity: 0; }
+.ig-card[data-playing="true"] .ig-video { opacity: 1; }
+.ig-type {
+  position: absolute;
+  z-index: 2;
+  top: clamp(12px, 1.2vw, 20px);
+  right: clamp(12px, 1.2vw, 20px);
+  width: clamp(22px, 1.8vw, 32px);
+  height: clamp(22px, 1.8vw, 32px);
+  stroke-width: 1.7;
+}
+.ig-meta {
+  position: absolute;
+  z-index: 2;
+  left: clamp(14px, 1.4vw, 24px);
+  bottom: clamp(14px, 1.4vw, 24px);
+  display: flex;
+  align-items: center;
+  gap: .45em;
+  font-size: clamp(14px, 1.2vw, 22px);
+  font-weight: 640;
+  letter-spacing: -.02em;
+}
+.ig-play { width: 1.05em; height: 1.05em; stroke-width: 2; }
+.ig-cta { display: flex; justify-content: center; margin-top: clamp(32px, 3vw, 56px); }
+.ig-follow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45em;
+  min-height: clamp(52px, 4.2vw, 72px);
+  padding: 0 clamp(36px, 3.8vw, 72px);
+  border: 1.5px solid var(--ig-ink);
+  border-radius: 999px;
+  font-size: clamp(16px, 1.2vw, 22px);
+  font-weight: 620;
+  letter-spacing: -.03em;
+  text-decoration: none;
+  transition: background .3s, color .3s, border-color .3s;
+}
+.ig-follow svg { width: 1em; height: 1em; transition: transform .3s; }
+.ig-card:focus-visible { outline-offset: 3px; }
+@media (hover: hover) {
+  .ig-card:hover .ig-media { transform: scale(1.04); }
+  .ig-handle:hover { color: var(--ig-orange); }
+  .ig-handle:hover svg, .ig-follow:hover svg { transform: translate(2px, -2px); }
+  .ig-follow:hover { background: var(--ig-orange); border-color: var(--ig-orange); color: #fffaf3; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ig-section .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .8s ease, transform .9s cubic-bezier(.2, .7, .2, 1);
+  }
+  .ig-section .ig-item.reveal { transition-delay: calc(var(--ig-index) * 80ms); }
+  .ig-section .reveal.is-visible { opacity: 1; transform: none; }
+}
+@media (max-width: 900px) {
+  .ig-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .ig-section { padding: 64px 5.6vw 56px; }
+  .ig-top { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .ig-follow { width: 100%; }
+}
